@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.image-container{
+  border: 2px;
+  border-style: solid;
+  border-color: black;
+  width: 600px;
+  height: 500px;
+  margin-top: 14px;
+ 
+}
+.image-container img{
+  width: 596px;
+  height: 496px;
+  position: relative;
+  overflow: hidden;
+  display: none;
+}
+.image-container img.active{
+  display: block;
+
+}
+button{
+  width: 100px;
+  height: 30px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover:nth-child(1){
+  background-color: blue;
+  cursor: pointer;
+}
+button:hover:nth-child(2){
+  background-color: blue;
+  cursor: pointer;
+}
+button:active:nth-child(1){
+  background-color: red;
+  cursor: pointer;
+}
+button:active:nth-child(2){
+  background-color: rgb(255, 94, 0);
+  cursor: pointer;
+}
+button:focus{
+  background-color: yellow;
+  cursor: pointer;
+}
